@@ -68,8 +68,10 @@
             label6 = new Label();
             label7 = new Label();
             label8 = new Label();
+            pictureBox1 = new PictureBox();
             guna2Panel1.SuspendLayout();
             guna2Panel2.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
             // guna2Panel1
@@ -319,11 +321,11 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Font = new Font("Britannic Bold", 13.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label1.Font = new Font("Britannic Bold", 16.2F);
             label1.ForeColor = Color.AliceBlue;
             label1.Location = new Point(85, 37);
             label1.Name = "label1";
-            label1.Size = new Size(70, 26);
+            label1.Size = new Size(85, 31);
             label1.TabIndex = 1;
             label1.Text = "Learn";
             // 
@@ -331,11 +333,11 @@
             // 
             label2.AutoSize = true;
             label2.BackColor = Color.Transparent;
-            label2.Font = new Font("Britannic Bold", 13.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label2.Font = new Font("Britannic Bold", 16.2F);
             label2.ForeColor = Color.RoyalBlue;
-            label2.Location = new Point(148, 37);
+            label2.Location = new Point(162, 37);
             label2.Name = "label2";
-            label2.Size = new Size(58, 26);
+            label2.Size = new Size(71, 31);
             label2.TabIndex = 2;
             label2.Text = "Ease";
             // 
@@ -405,12 +407,23 @@
             label8.TabIndex = 8;
             label8.Text = "team supporting every step of the journey.";
             // 
+            // pictureBox1
+            // 
+            pictureBox1.Image = Properties.Resources._835238e0_734b_43b3_80a8_5eb478f069bd;
+            pictureBox1.Location = new Point(29, 30);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(53, 45);
+            pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
+            pictureBox1.TabIndex = 9;
+            pictureBox1.TabStop = false;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Navy;
             ClientSize = new Size(1902, 1033);
+            Controls.Add(pictureBox1);
             Controls.Add(label8);
             Controls.Add(label7);
             Controls.Add(label6);
@@ -425,6 +438,7 @@
             guna2Panel1.ResumeLayout(false);
             guna2Panel2.ResumeLayout(false);
             guna2Panel2.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -455,5 +469,6 @@
         private CheckBox checkBox1;
         private LinkLabel linkLabel1;
         private Guna.UI2.WinForms.Guna2Button guna2Button1;
+        private PictureBox pictureBox1;
     }
 }

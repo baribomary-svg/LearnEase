@@ -63,9 +63,79 @@ namespace LearnEase.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap _082f9ccc_920c_459b_ae1b_e8b8fe47948c {
+            get {
+                object obj = ResourceManager.GetObject("082f9ccc-920c-459b-ae1b-e8b8fe47948c", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap _204931c6_2761_4a13_bf78_73b410210697 {
+            get {
+                object obj = ResourceManager.GetObject("204931c6-2761-4a13-bf78-73b410210697", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap _3d62f602_15c6_4637_8e20_9a21e88d3fd5 {
+            get {
+                object obj = ResourceManager.GetObject("3d62f602-15c6-4637-8e20-9a21e88d3fd5", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap _3d62f602_15c6_4637_8e20_9a21e88d3fd51 {
+            get {
+                object obj = ResourceManager.GetObject("3d62f602-15c6-4637-8e20-9a21e88d3fd51", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap _70dc1f1e_a8f3_4cad_bcad_e8b1a3fc98ad {
             get {
                 object obj = ResourceManager.GetObject("70dc1f1e-a8f3-4cad-bcad-e8b1a3fc98ad", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap _823b4c1d_4ab6_4c82_ae73_c27227f0ead3 {
+            get {
+                object obj = ResourceManager.GetObject("823b4c1d-4ab6-4c82-ae73-c27227f0ead3", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap _835238e0_734b_43b3_80a8_5eb478f069bd {
+            get {
+                object obj = ResourceManager.GetObject("835238e0-734b-43b3-80a8-5eb478f069bd", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap a20c3f47_c9de_40e1_bdb9_39c255c65ae8 {
+            get {
+                object obj = ResourceManager.GetObject("a20c3f47-c9de-40e1-bdb9-39c255c65ae8", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
