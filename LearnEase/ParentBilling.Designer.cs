@@ -69,12 +69,12 @@
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges38 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges45 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges46 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges43 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges44 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges41 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges42 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges39 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges40 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges41 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges42 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges43 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges44 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             panel2 = new Panel();
             pictureBox1 = new PictureBox();
             label2 = new Label();
@@ -109,10 +109,10 @@
             guna2ComboBox2 = new Guna.UI2.WinForms.Guna2ComboBox();
             guna2TextBox1 = new Guna.UI2.WinForms.Guna2TextBox();
             guna2Panel3 = new Guna.UI2.WinForms.Guna2Panel();
+            pictureBox4 = new PictureBox();
             label13 = new Label();
             label14 = new Label();
             label15 = new Label();
-            pictureBox4 = new PictureBox();
             guna2Panel2 = new Guna.UI2.WinForms.Guna2Panel();
             pictureBox7 = new PictureBox();
             label6 = new Label();
@@ -124,19 +124,8 @@
             label16 = new Label();
             label17 = new Label();
             guna2Panel5 = new Guna.UI2.WinForms.Guna2Panel();
-            label28 = new Label();
-            guna2Separator3 = new Guna.UI2.WinForms.Guna2Separator();
-            guna2Separator2 = new Guna.UI2.WinForms.Guna2Separator();
-            label30 = new Label();
-            label31 = new Label();
-            label18 = new Label();
-            label19 = new Label();
-            label22 = new Label();
-            label23 = new Label();
-            label29 = new Label();
-            label24 = new Label();
-            guna2Panel6 = new Guna.UI2.WinForms.Guna2Panel();
-            label25 = new Label();
+            guna2Button4 = new Guna.UI2.WinForms.Guna2Button();
+            label35 = new Label();
             guna2Panel8 = new Guna.UI2.WinForms.Guna2Panel();
             label26 = new Label();
             label27 = new Label();
@@ -144,8 +133,19 @@
             guna2Separator4 = new Guna.UI2.WinForms.Guna2Separator();
             label33 = new Label();
             label34 = new Label();
-            label35 = new Label();
-            guna2Button4 = new Guna.UI2.WinForms.Guna2Button();
+            guna2Panel6 = new Guna.UI2.WinForms.Guna2Panel();
+            label25 = new Label();
+            label24 = new Label();
+            label29 = new Label();
+            label23 = new Label();
+            label22 = new Label();
+            label19 = new Label();
+            label18 = new Label();
+            label28 = new Label();
+            guna2Separator3 = new Guna.UI2.WinForms.Guna2Separator();
+            guna2Separator2 = new Guna.UI2.WinForms.Guna2Separator();
+            label30 = new Label();
+            label31 = new Label();
             panel2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             guna2Panel7.SuspendLayout();
@@ -161,8 +161,8 @@
             guna2Panel4.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox8).BeginInit();
             guna2Panel5.SuspendLayout();
-            guna2Panel6.SuspendLayout();
             guna2Panel8.SuspendLayout();
+            guna2Panel6.SuspendLayout();
             SuspendLayout();
             // 
             // panel2
@@ -263,9 +263,9 @@
             btnParentBilling.DisabledState.CustomBorderColor = Color.DarkGray;
             btnParentBilling.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
             btnParentBilling.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
-            btnParentBilling.FillColor = Color.Transparent;
+            btnParentBilling.FillColor = Color.White;
             btnParentBilling.Font = new Font("Bahnschrift", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnParentBilling.ForeColor = Color.White;
+            btnParentBilling.ForeColor = Color.Navy;
             btnParentBilling.Location = new Point(12, 655);
             btnParentBilling.Name = "btnParentBilling";
             btnParentBilling.ShadowDecoration.CustomizableEdges = customizableEdges6;
@@ -317,9 +317,9 @@
             btnParentLearningProgress.DisabledState.CustomBorderColor = Color.DarkGray;
             btnParentLearningProgress.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
             btnParentLearningProgress.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
-            btnParentLearningProgress.FillColor = Color.White;
+            btnParentLearningProgress.FillColor = Color.Transparent;
             btnParentLearningProgress.Font = new Font("Bahnschrift", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnParentLearningProgress.ForeColor = Color.Navy;
+            btnParentLearningProgress.ForeColor = Color.White;
             btnParentLearningProgress.Location = new Point(12, 469);
             btnParentLearningProgress.Name = "btnParentLearningProgress";
             btnParentLearningProgress.ShadowDecoration.CustomizableEdges = customizableEdges12;
@@ -589,9 +589,9 @@
             label9.ForeColor = Color.RoyalBlue;
             label9.Location = new Point(367, 43);
             label9.Name = "label9";
-            label9.Size = new Size(587, 23);
+            label9.Size = new Size(402, 23);
             label9.TabIndex = 32;
-            label9.Text = "P A R E N T    P O R T A L   /   L E A R N I N G   P R O G R E S S\r\n";
+            label9.Text = "P A R E N T    P O R T A L   /   B I L L I N G\r\n";
             // 
             // guna2Button3
             // 
@@ -601,10 +601,10 @@
             guna2Button3.DisabledState.CustomBorderColor = Color.DarkGray;
             guna2Button3.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
             guna2Button3.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
-            guna2Button3.FillColor = Color.Silver;
+            guna2Button3.FillColor = Color.AliceBlue;
             guna2Button3.Font = new Font("Bahnschrift", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
             guna2Button3.ForeColor = Color.Navy;
-            guna2Button3.Location = new Point(1740, 239);
+            guna2Button3.Location = new Point(1674, 239);
             guna2Button3.Name = "guna2Button3";
             guna2Button3.ShadowDecoration.CustomizableEdges = customizableEdges28;
             guna2Button3.Size = new Size(132, 36);
@@ -668,6 +668,16 @@
             guna2Panel3.Size = new Size(484, 155);
             guna2Panel3.TabIndex = 44;
             // 
+            // pictureBox4
+            // 
+            pictureBox4.Image = Properties.Resources._082f9ccc_920c_459b_ae1b_e8b8fe47948c;
+            pictureBox4.Location = new Point(408, 19);
+            pictureBox4.Name = "pictureBox4";
+            pictureBox4.Size = new Size(40, 40);
+            pictureBox4.SizeMode = PictureBoxSizeMode.StretchImage;
+            pictureBox4.TabIndex = 15;
+            pictureBox4.TabStop = false;
+            // 
             // label13
             // 
             label13.AutoSize = true;
@@ -703,16 +713,6 @@
             label15.Size = new Size(136, 28);
             label15.TabIndex = 5;
             label15.Text = "Outstanding";
-            // 
-            // pictureBox4
-            // 
-            pictureBox4.Image = Properties.Resources._082f9ccc_920c_459b_ae1b_e8b8fe47948c;
-            pictureBox4.Location = new Point(408, 19);
-            pictureBox4.Name = "pictureBox4";
-            pictureBox4.Size = new Size(40, 40);
-            pictureBox4.SizeMode = PictureBoxSizeMode.StretchImage;
-            pictureBox4.TabIndex = 15;
-            pictureBox4.TabStop = false;
             // 
             // guna2Panel2
             // 
@@ -874,154 +874,35 @@
             guna2Panel5.Size = new Size(1505, 501);
             guna2Panel5.TabIndex = 47;
             // 
-            // label28
+            // guna2Button4
             // 
-            label28.AutoSize = true;
-            label28.BackColor = Color.Transparent;
-            label28.Font = new Font("Rockwell", 10.2F, FontStyle.Italic, GraphicsUnit.Point, 0);
-            label28.ForeColor = Color.Azure;
-            label28.Location = new Point(247, 91);
-            label28.Name = "label28";
-            label28.Size = new Size(133, 20);
-            label28.TabIndex = 42;
-            label28.Text = "Maryleen Baribo";
+            guna2Button4.BorderRadius = 10;
+            guna2Button4.CustomizableEdges = customizableEdges39;
+            guna2Button4.DisabledState.BorderColor = Color.DarkGray;
+            guna2Button4.DisabledState.CustomBorderColor = Color.DarkGray;
+            guna2Button4.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
+            guna2Button4.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
+            guna2Button4.FillColor = Color.Navy;
+            guna2Button4.Font = new Font("Bahnschrift", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            guna2Button4.ForeColor = Color.White;
+            guna2Button4.Location = new Point(1232, 68);
+            guna2Button4.Name = "guna2Button4";
+            guna2Button4.ShadowDecoration.CustomizableEdges = customizableEdges40;
+            guna2Button4.Size = new Size(188, 36);
+            guna2Button4.TabIndex = 62;
+            guna2Button4.Text = "Submit reference";
             // 
-            // guna2Separator3
+            // label35
             // 
-            guna2Separator3.FillColor = Color.Navy;
-            guna2Separator3.Location = new Point(3, 44);
-            guna2Separator3.Name = "guna2Separator3";
-            guna2Separator3.Size = new Size(1499, 12);
-            guna2Separator3.TabIndex = 41;
-            // 
-            // guna2Separator2
-            // 
-            guna2Separator2.FillColor = Color.Navy;
-            guna2Separator2.Location = new Point(3, 123);
-            guna2Separator2.Name = "guna2Separator2";
-            guna2Separator2.Size = new Size(1499, 12);
-            guna2Separator2.TabIndex = 33;
-            // 
-            // label30
-            // 
-            label30.AutoSize = true;
-            label30.BackColor = Color.Transparent;
-            label30.Font = new Font("Rockwell", 10.2F, FontStyle.Italic, GraphicsUnit.Point, 0);
-            label30.ForeColor = Color.SteelBlue;
-            label30.Location = new Point(247, 71);
-            label30.Name = "label30";
-            label30.Size = new Size(176, 20);
-            label30.TabIndex = 24;
-            label30.Text = "Monthly ABA program";
-            // 
-            // label31
-            // 
-            label31.AutoSize = true;
-            label31.BackColor = Color.Transparent;
-            label31.Font = new Font("Arial Rounded MT Bold", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label31.ForeColor = Color.MidnightBlue;
-            label31.Location = new Point(29, 79);
-            label31.Name = "label31";
-            label31.Size = new Size(88, 23);
-            label31.TabIndex = 23;
-            label31.Text = "INV-101";
-            // 
-            // label18
-            // 
-            label18.AutoSize = true;
-            label18.BackColor = Color.Transparent;
-            label18.Font = new Font("Arial Rounded MT Bold", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label18.ForeColor = Color.MidnightBlue;
-            label18.Location = new Point(29, 17);
-            label18.Name = "label18";
-            label18.Size = new Size(75, 21);
-            label18.TabIndex = 48;
-            label18.Text = "Invoice";
-            // 
-            // label19
-            // 
-            label19.AutoSize = true;
-            label19.BackColor = Color.Transparent;
-            label19.Font = new Font("Arial Rounded MT Bold", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label19.ForeColor = Color.MidnightBlue;
-            label19.Location = new Point(247, 17);
-            label19.Name = "label19";
-            label19.Size = new Size(112, 21);
-            label19.TabIndex = 49;
-            label19.Text = "Description";
-            // 
-            // label22
-            // 
-            label22.AutoSize = true;
-            label22.BackColor = Color.Transparent;
-            label22.Font = new Font("Arial Rounded MT Bold", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label22.ForeColor = Color.MidnightBlue;
-            label22.Location = new Point(751, 17);
-            label22.Name = "label22";
-            label22.Size = new Size(78, 21);
-            label22.TabIndex = 50;
-            label22.Text = "Amount";
-            // 
-            // label23
-            // 
-            label23.AutoSize = true;
-            label23.BackColor = Color.Transparent;
-            label23.Font = new Font("Arial Rounded MT Bold", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label23.ForeColor = Color.MidnightBlue;
-            label23.Location = new Point(1047, 17);
-            label23.Name = "label23";
-            label23.Size = new Size(66, 21);
-            label23.TabIndex = 51;
-            label23.Text = "Status";
-            // 
-            // label29
-            // 
-            label29.AutoSize = true;
-            label29.BackColor = Color.Transparent;
-            label29.Font = new Font("Arial Rounded MT Bold", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label29.ForeColor = Color.MidnightBlue;
-            label29.Location = new Point(1282, 17);
-            label29.Name = "label29";
-            label29.Size = new Size(67, 21);
-            label29.TabIndex = 52;
-            label29.Text = "Action";
-            // 
-            // label24
-            // 
-            label24.AutoSize = true;
-            label24.BackColor = Color.Transparent;
-            label24.Font = new Font("Rockwell", 10.2F, FontStyle.Italic, GraphicsUnit.Point, 0);
-            label24.ForeColor = Color.SteelBlue;
-            label24.Location = new Point(758, 74);
-            label24.Name = "label24";
-            label24.Size = new Size(61, 20);
-            label24.TabIndex = 53;
-            label24.Text = "₱1,500";
-            // 
-            // guna2Panel6
-            // 
-            guna2Panel6.BackColor = Color.Transparent;
-            guna2Panel6.BorderRadius = 10;
-            guna2Panel6.Controls.Add(label25);
-            guna2Panel6.CustomizableEdges = customizableEdges43;
-            guna2Panel6.FillColor = Color.Moccasin;
-            guna2Panel6.Location = new Point(1040, 68);
-            guna2Panel6.Name = "guna2Panel6";
-            guna2Panel6.ShadowDecoration.CustomizableEdges = customizableEdges44;
-            guna2Panel6.Size = new Size(81, 37);
-            guna2Panel6.TabIndex = 54;
-            // 
-            // label25
-            // 
-            label25.AutoSize = true;
-            label25.BackColor = Color.Transparent;
-            label25.Font = new Font("Bahnschrift", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label25.ForeColor = Color.Chocolate;
-            label25.Location = new Point(16, 7);
-            label25.Name = "label25";
-            label25.Size = new Size(49, 21);
-            label25.TabIndex = 30;
-            label25.Text = "• Due";
+            label35.AutoSize = true;
+            label35.BackColor = Color.Transparent;
+            label35.Font = new Font("Rockwell", 10.2F, FontStyle.Italic, GraphicsUnit.Point, 0);
+            label35.ForeColor = Color.SteelBlue;
+            label35.Location = new Point(1275, 158);
+            label35.Name = "label35";
+            label35.Size = new Size(83, 20);
+            label35.TabIndex = 61;
+            label35.Text = "Recorded";
             // 
             // guna2Panel8
             // 
@@ -1104,35 +985,154 @@
             label34.TabIndex = 55;
             label34.Text = "INV-101";
             // 
-            // label35
+            // guna2Panel6
             // 
-            label35.AutoSize = true;
-            label35.BackColor = Color.Transparent;
-            label35.Font = new Font("Rockwell", 10.2F, FontStyle.Italic, GraphicsUnit.Point, 0);
-            label35.ForeColor = Color.SteelBlue;
-            label35.Location = new Point(1275, 158);
-            label35.Name = "label35";
-            label35.Size = new Size(83, 20);
-            label35.TabIndex = 61;
-            label35.Text = "Recorded";
+            guna2Panel6.BackColor = Color.Transparent;
+            guna2Panel6.BorderRadius = 10;
+            guna2Panel6.Controls.Add(label25);
+            guna2Panel6.CustomizableEdges = customizableEdges43;
+            guna2Panel6.FillColor = Color.Moccasin;
+            guna2Panel6.Location = new Point(1040, 68);
+            guna2Panel6.Name = "guna2Panel6";
+            guna2Panel6.ShadowDecoration.CustomizableEdges = customizableEdges44;
+            guna2Panel6.Size = new Size(81, 37);
+            guna2Panel6.TabIndex = 54;
             // 
-            // guna2Button4
+            // label25
             // 
-            guna2Button4.BorderRadius = 10;
-            guna2Button4.CustomizableEdges = customizableEdges39;
-            guna2Button4.DisabledState.BorderColor = Color.DarkGray;
-            guna2Button4.DisabledState.CustomBorderColor = Color.DarkGray;
-            guna2Button4.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
-            guna2Button4.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
-            guna2Button4.FillColor = Color.Navy;
-            guna2Button4.Font = new Font("Bahnschrift", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            guna2Button4.ForeColor = Color.White;
-            guna2Button4.Location = new Point(1232, 68);
-            guna2Button4.Name = "guna2Button4";
-            guna2Button4.ShadowDecoration.CustomizableEdges = customizableEdges40;
-            guna2Button4.Size = new Size(188, 36);
-            guna2Button4.TabIndex = 62;
-            guna2Button4.Text = "Submit reference";
+            label25.AutoSize = true;
+            label25.BackColor = Color.Transparent;
+            label25.Font = new Font("Bahnschrift", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label25.ForeColor = Color.Chocolate;
+            label25.Location = new Point(16, 7);
+            label25.Name = "label25";
+            label25.Size = new Size(49, 21);
+            label25.TabIndex = 30;
+            label25.Text = "• Due";
+            // 
+            // label24
+            // 
+            label24.AutoSize = true;
+            label24.BackColor = Color.Transparent;
+            label24.Font = new Font("Rockwell", 10.2F, FontStyle.Italic, GraphicsUnit.Point, 0);
+            label24.ForeColor = Color.SteelBlue;
+            label24.Location = new Point(758, 74);
+            label24.Name = "label24";
+            label24.Size = new Size(61, 20);
+            label24.TabIndex = 53;
+            label24.Text = "₱1,500";
+            // 
+            // label29
+            // 
+            label29.AutoSize = true;
+            label29.BackColor = Color.Transparent;
+            label29.Font = new Font("Arial Rounded MT Bold", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label29.ForeColor = Color.MidnightBlue;
+            label29.Location = new Point(1282, 17);
+            label29.Name = "label29";
+            label29.Size = new Size(67, 21);
+            label29.TabIndex = 52;
+            label29.Text = "Action";
+            // 
+            // label23
+            // 
+            label23.AutoSize = true;
+            label23.BackColor = Color.Transparent;
+            label23.Font = new Font("Arial Rounded MT Bold", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label23.ForeColor = Color.MidnightBlue;
+            label23.Location = new Point(1047, 17);
+            label23.Name = "label23";
+            label23.Size = new Size(66, 21);
+            label23.TabIndex = 51;
+            label23.Text = "Status";
+            // 
+            // label22
+            // 
+            label22.AutoSize = true;
+            label22.BackColor = Color.Transparent;
+            label22.Font = new Font("Arial Rounded MT Bold", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label22.ForeColor = Color.MidnightBlue;
+            label22.Location = new Point(751, 17);
+            label22.Name = "label22";
+            label22.Size = new Size(78, 21);
+            label22.TabIndex = 50;
+            label22.Text = "Amount";
+            // 
+            // label19
+            // 
+            label19.AutoSize = true;
+            label19.BackColor = Color.Transparent;
+            label19.Font = new Font("Arial Rounded MT Bold", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label19.ForeColor = Color.MidnightBlue;
+            label19.Location = new Point(247, 17);
+            label19.Name = "label19";
+            label19.Size = new Size(112, 21);
+            label19.TabIndex = 49;
+            label19.Text = "Description";
+            // 
+            // label18
+            // 
+            label18.AutoSize = true;
+            label18.BackColor = Color.Transparent;
+            label18.Font = new Font("Arial Rounded MT Bold", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label18.ForeColor = Color.MidnightBlue;
+            label18.Location = new Point(29, 17);
+            label18.Name = "label18";
+            label18.Size = new Size(75, 21);
+            label18.TabIndex = 48;
+            label18.Text = "Invoice";
+            // 
+            // label28
+            // 
+            label28.AutoSize = true;
+            label28.BackColor = Color.Transparent;
+            label28.Font = new Font("Rockwell", 10.2F, FontStyle.Italic, GraphicsUnit.Point, 0);
+            label28.ForeColor = Color.Azure;
+            label28.Location = new Point(247, 91);
+            label28.Name = "label28";
+            label28.Size = new Size(133, 20);
+            label28.TabIndex = 42;
+            label28.Text = "Maryleen Baribo";
+            // 
+            // guna2Separator3
+            // 
+            guna2Separator3.FillColor = Color.Navy;
+            guna2Separator3.Location = new Point(3, 44);
+            guna2Separator3.Name = "guna2Separator3";
+            guna2Separator3.Size = new Size(1499, 12);
+            guna2Separator3.TabIndex = 41;
+            // 
+            // guna2Separator2
+            // 
+            guna2Separator2.FillColor = Color.Navy;
+            guna2Separator2.Location = new Point(3, 123);
+            guna2Separator2.Name = "guna2Separator2";
+            guna2Separator2.Size = new Size(1499, 12);
+            guna2Separator2.TabIndex = 33;
+            // 
+            // label30
+            // 
+            label30.AutoSize = true;
+            label30.BackColor = Color.Transparent;
+            label30.Font = new Font("Rockwell", 10.2F, FontStyle.Italic, GraphicsUnit.Point, 0);
+            label30.ForeColor = Color.SteelBlue;
+            label30.Location = new Point(247, 71);
+            label30.Name = "label30";
+            label30.Size = new Size(176, 20);
+            label30.TabIndex = 24;
+            label30.Text = "Monthly ABA program";
+            // 
+            // label31
+            // 
+            label31.AutoSize = true;
+            label31.BackColor = Color.Transparent;
+            label31.Font = new Font("Arial Rounded MT Bold", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label31.ForeColor = Color.MidnightBlue;
+            label31.Location = new Point(29, 79);
+            label31.Name = "label31";
+            label31.Size = new Size(88, 23);
+            label31.TabIndex = 23;
+            label31.Text = "INV-101";
             // 
             // ParentBilling
             // 
@@ -1180,10 +1180,10 @@
             ((System.ComponentModel.ISupportInitialize)pictureBox8).EndInit();
             guna2Panel5.ResumeLayout(false);
             guna2Panel5.PerformLayout();
-            guna2Panel6.ResumeLayout(false);
-            guna2Panel6.PerformLayout();
             guna2Panel8.ResumeLayout(false);
             guna2Panel8.PerformLayout();
+            guna2Panel6.ResumeLayout(false);
+            guna2Panel6.PerformLayout();
             ResumeLayout(false);
             PerformLayout();
         }

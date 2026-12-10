@@ -55,20 +55,18 @@
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ParentMessages));
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges25 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges26 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges39 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges40 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges37 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges38 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges35 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges36 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges33 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges34 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges31 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges32 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges29 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges30 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges27 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges28 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges29 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges30 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges31 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges32 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges33 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges34 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges35 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges36 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             panel2 = new Panel();
             pictureBox1 = new PictureBox();
             label2 = new Label();
@@ -100,24 +98,23 @@
             label5 = new Label();
             label10 = new Label();
             guna2Panel2 = new Guna.UI2.WinForms.Guna2Panel();
-            guna2vSeparator1 = new Guna.UI2.WinForms.Guna2VSeparator();
-            pictureBox4 = new PictureBox();
-            label28 = new Label();
-            label8 = new Label();
-            guna2Panel3 = new Guna.UI2.WinForms.Guna2Panel();
+            guna2Button5 = new Guna.UI2.WinForms.Guna2Button();
+            guna2TextBox1 = new Guna.UI2.WinForms.Guna2TextBox();
+            guna2Panel5 = new Guna.UI2.WinForms.Guna2Panel();
+            label16 = new Label();
+            label14 = new Label();
+            guna2Panel4 = new Guna.UI2.WinForms.Guna2Panel();
+            label15 = new Label();
+            label13 = new Label();
+            label12 = new Label();
             pictureBox7 = new PictureBox();
             label6 = new Label();
             label7 = new Label();
-            label12 = new Label();
-            guna2Panel4 = new Guna.UI2.WinForms.Guna2Panel();
-            label13 = new Label();
-            guna2Panel5 = new Guna.UI2.WinForms.Guna2Panel();
-            label14 = new Label();
-            label15 = new Label();
-            label16 = new Label();
-            guna2TextBox1 = new Guna.UI2.WinForms.Guna2TextBox();
-            guna2Button2 = new Guna.UI2.WinForms.Guna2Button();
-            guna2Button5 = new Guna.UI2.WinForms.Guna2Button();
+            guna2Panel3 = new Guna.UI2.WinForms.Guna2Panel();
+            pictureBox4 = new PictureBox();
+            label8 = new Label();
+            label28 = new Label();
+            guna2vSeparator1 = new Guna.UI2.WinForms.Guna2VSeparator();
             panel2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
@@ -127,11 +124,11 @@
             ((System.ComponentModel.ISupportInitialize)pictureBox5).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox6).BeginInit();
             guna2Panel2.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBox4).BeginInit();
-            guna2Panel3.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBox7).BeginInit();
-            guna2Panel4.SuspendLayout();
             guna2Panel5.SuspendLayout();
+            guna2Panel4.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox7).BeginInit();
+            guna2Panel3.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox4).BeginInit();
             SuspendLayout();
             // 
             // panel2
@@ -250,9 +247,9 @@
             btnParentMessages.DisabledState.CustomBorderColor = Color.DarkGray;
             btnParentMessages.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
             btnParentMessages.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
-            btnParentMessages.FillColor = Color.Transparent;
+            btnParentMessages.FillColor = Color.White;
             btnParentMessages.Font = new Font("Bahnschrift", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnParentMessages.ForeColor = Color.White;
+            btnParentMessages.ForeColor = Color.Navy;
             btnParentMessages.Location = new Point(12, 593);
             btnParentMessages.Name = "btnParentMessages";
             btnParentMessages.ShadowDecoration.CustomizableEdges = customizableEdges8;
@@ -286,9 +283,9 @@
             btnParentLearningProgress.DisabledState.CustomBorderColor = Color.DarkGray;
             btnParentLearningProgress.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
             btnParentLearningProgress.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
-            btnParentLearningProgress.FillColor = Color.White;
+            btnParentLearningProgress.FillColor = Color.Transparent;
             btnParentLearningProgress.Font = new Font("Bahnschrift", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnParentLearningProgress.ForeColor = Color.Navy;
+            btnParentLearningProgress.ForeColor = Color.White;
             btnParentLearningProgress.Location = new Point(12, 469);
             btnParentLearningProgress.Name = "btnParentLearningProgress";
             btnParentLearningProgress.ShadowDecoration.CustomizableEdges = customizableEdges12;
@@ -462,9 +459,9 @@
             label9.ForeColor = Color.RoyalBlue;
             label9.Location = new Point(365, 42);
             label9.Name = "label9";
-            label9.Size = new Size(587, 23);
+            label9.Size = new Size(432, 46);
             label9.TabIndex = 22;
-            label9.Text = "P A R E N T    P O R T A L   /   L E A R N I N G   P R O G R E S S\r\n";
+            label9.Text = "P A R E N T    P O R T A L   /   M E S S A G E S\r\n\r\n";
             // 
             // guna2Panel7
             // 
@@ -567,7 +564,6 @@
             guna2Panel2.BackColor = Color.Transparent;
             guna2Panel2.BorderRadius = 10;
             guna2Panel2.Controls.Add(guna2Button5);
-            guna2Panel2.Controls.Add(guna2Button2);
             guna2Panel2.Controls.Add(guna2TextBox1);
             guna2Panel2.Controls.Add(guna2Panel5);
             guna2Panel2.Controls.Add(guna2Panel4);
@@ -577,70 +573,134 @@
             guna2Panel2.Controls.Add(label7);
             guna2Panel2.Controls.Add(guna2Panel3);
             guna2Panel2.Controls.Add(guna2vSeparator1);
-            guna2Panel2.CustomizableEdges = customizableEdges39;
+            guna2Panel2.CustomizableEdges = customizableEdges37;
             guna2Panel2.FillColor = Color.LightSteelBlue;
             guna2Panel2.Location = new Point(365, 233);
             guna2Panel2.Name = "guna2Panel2";
-            guna2Panel2.ShadowDecoration.CustomizableEdges = customizableEdges40;
+            guna2Panel2.ShadowDecoration.CustomizableEdges = customizableEdges38;
             guna2Panel2.Size = new Size(1506, 788);
             guna2Panel2.TabIndex = 41;
             // 
-            // guna2vSeparator1
+            // guna2Button5
             // 
-            guna2vSeparator1.FillColor = Color.Navy;
-            guna2vSeparator1.Location = new Point(292, 3);
-            guna2vSeparator1.Name = "guna2vSeparator1";
-            guna2vSeparator1.Size = new Size(12, 782);
-            guna2vSeparator1.TabIndex = 0;
+            guna2Button5.BorderRadius = 10;
+            guna2Button5.CustomizableEdges = customizableEdges27;
+            guna2Button5.DisabledState.BorderColor = Color.DarkGray;
+            guna2Button5.DisabledState.CustomBorderColor = Color.DarkGray;
+            guna2Button5.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
+            guna2Button5.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
+            guna2Button5.FillColor = Color.Navy;
+            guna2Button5.Font = new Font("Bahnschrift", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            guna2Button5.ForeColor = Color.White;
+            guna2Button5.Location = new Point(1333, 713);
+            guna2Button5.Name = "guna2Button5";
+            guna2Button5.ShadowDecoration.CustomizableEdges = customizableEdges28;
+            guna2Button5.Size = new Size(160, 60);
+            guna2Button5.TabIndex = 45;
+            guna2Button5.Text = "Send";
             // 
-            // pictureBox4
+            // guna2TextBox1
             // 
-            pictureBox4.BackColor = Color.Transparent;
-            pictureBox4.Image = Properties.Resources._823b4c1d_4ab6_4c82_ae73_c27227f0ead3;
-            pictureBox4.Location = new Point(16, 12);
-            pictureBox4.Name = "pictureBox4";
-            pictureBox4.Size = new Size(45, 45);
-            pictureBox4.SizeMode = PictureBoxSizeMode.StretchImage;
-            pictureBox4.TabIndex = 31;
-            pictureBox4.TabStop = false;
+            guna2TextBox1.BorderRadius = 10;
+            guna2TextBox1.CustomizableEdges = customizableEdges29;
+            guna2TextBox1.DefaultText = "Share a learning update...";
+            guna2TextBox1.DisabledState.BorderColor = Color.FromArgb(208, 208, 208);
+            guna2TextBox1.DisabledState.FillColor = Color.FromArgb(226, 226, 226);
+            guna2TextBox1.DisabledState.ForeColor = Color.FromArgb(138, 138, 138);
+            guna2TextBox1.DisabledState.PlaceholderForeColor = Color.FromArgb(138, 138, 138);
+            guna2TextBox1.FocusedState.BorderColor = Color.FromArgb(94, 148, 255);
+            guna2TextBox1.Font = new Font("Segoe UI", 9F);
+            guna2TextBox1.HoverState.BorderColor = Color.FromArgb(94, 148, 255);
+            guna2TextBox1.Location = new Point(325, 713);
+            guna2TextBox1.Margin = new Padding(3, 4, 3, 4);
+            guna2TextBox1.Name = "guna2TextBox1";
+            guna2TextBox1.PlaceholderText = "";
+            guna2TextBox1.SelectedText = "";
+            guna2TextBox1.ShadowDecoration.CustomizableEdges = customizableEdges30;
+            guna2TextBox1.Size = new Size(1002, 60);
+            guna2TextBox1.TabIndex = 43;
             // 
-            // label28
+            // guna2Panel5
             // 
-            label28.AutoSize = true;
-            label28.BackColor = Color.Transparent;
-            label28.Font = new Font("Arial Rounded MT Bold", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label28.ForeColor = Color.MidnightBlue;
-            label28.Location = new Point(67, 12);
-            label28.Name = "label28";
-            label28.Size = new Size(201, 23);
-            label28.TabIndex = 32;
-            label28.Text = "Teodorico Santiago";
+            guna2Panel5.BorderRadius = 10;
+            guna2Panel5.Controls.Add(label16);
+            guna2Panel5.Controls.Add(label14);
+            guna2Panel5.CustomizableEdges = customizableEdges31;
+            guna2Panel5.FillColor = Color.DarkBlue;
+            guna2Panel5.Location = new Point(702, 314);
+            guna2Panel5.Name = "guna2Panel5";
+            guna2Panel5.ShadowDecoration.CustomizableEdges = customizableEdges32;
+            guna2Panel5.Size = new Size(768, 84);
+            guna2Panel5.TabIndex = 42;
             // 
-            // label8
+            // label16
             // 
-            label8.AutoSize = true;
-            label8.BackColor = Color.Transparent;
-            label8.Font = new Font("Rockwell", 10.2F, FontStyle.Italic, GraphicsUnit.Point, 0);
-            label8.ForeColor = Color.SteelBlue;
-            label8.Location = new Point(67, 35);
-            label8.Name = "label8";
-            label8.Size = new Size(115, 20);
-            label8.TabIndex = 35;
-            label8.Text = "ABA Therapist";
+            label16.AutoSize = true;
+            label16.Font = new Font("Segoe UI", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label16.ForeColor = Color.White;
+            label16.Location = new Point(21, 55);
+            label16.Name = "label16";
+            label16.Size = new Size(61, 20);
+            label16.TabIndex = 43;
+            label16.Text = "9:45 PM";
             // 
-            // guna2Panel3
+            // label14
             // 
-            guna2Panel3.BorderRadius = 10;
-            guna2Panel3.Controls.Add(pictureBox4);
-            guna2Panel3.Controls.Add(label8);
-            guna2Panel3.Controls.Add(label28);
-            guna2Panel3.CustomizableEdges = customizableEdges37;
-            guna2Panel3.FillColor = Color.AliceBlue;
-            guna2Panel3.Location = new Point(11, 27);
-            guna2Panel3.Name = "guna2Panel3";
-            guna2Panel3.ShadowDecoration.CustomizableEdges = customizableEdges38;
-            guna2Panel3.Size = new Size(278, 65);
-            guna2Panel3.TabIndex = 36;
+            label14.AutoSize = true;
+            label14.Font = new Font("Segoe UI", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label14.ForeColor = Color.White;
+            label14.Location = new Point(19, 20);
+            label14.Name = "label14";
+            label14.Size = new Size(119, 23);
+            label14.TabIndex = 41;
+            label14.Text = "Tanginamo po";
+            // 
+            // guna2Panel4
+            // 
+            guna2Panel4.BorderRadius = 10;
+            guna2Panel4.Controls.Add(label15);
+            guna2Panel4.Controls.Add(label13);
+            guna2Panel4.CustomizableEdges = customizableEdges33;
+            guna2Panel4.FillColor = Color.AliceBlue;
+            guna2Panel4.Location = new Point(325, 78);
+            guna2Panel4.Name = "guna2Panel4";
+            guna2Panel4.ShadowDecoration.CustomizableEdges = customizableEdges34;
+            guna2Panel4.Size = new Size(768, 115);
+            guna2Panel4.TabIndex = 41;
+            // 
+            // label15
+            // 
+            label15.AutoSize = true;
+            label15.Font = new Font("Segoe UI", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label15.ForeColor = Color.Black;
+            label15.Location = new Point(19, 77);
+            label15.Name = "label15";
+            label15.Size = new Size(61, 20);
+            label15.TabIndex = 42;
+            label15.Text = "9:45 PM";
+            // 
+            // label13
+            // 
+            label13.AutoSize = true;
+            label13.Font = new Font("Segoe UI", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label13.ForeColor = Color.Black;
+            label13.Location = new Point(19, 20);
+            label13.Name = "label13";
+            label13.Size = new Size(628, 23);
+            label13.TabIndex = 41;
+            label13.Text = "Ako nga pala teacher mo crush kita nak, crushback mo ko perfect kita sa exam ;>";
+            // 
+            // label12
+            // 
+            label12.AutoSize = true;
+            label12.BackColor = Color.Transparent;
+            label12.Font = new Font("Arial Rounded MT Bold", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label12.ForeColor = Color.MidnightBlue;
+            label12.Location = new Point(325, 32);
+            label12.Name = "label12";
+            label12.Size = new Size(201, 23);
+            label12.TabIndex = 40;
+            label12.Text = "Teodorico Santiago";
             // 
             // pictureBox7
             // 
@@ -677,142 +737,62 @@
             label7.TabIndex = 38;
             label7.Text = "Teodorico Santiago";
             // 
-            // label12
+            // guna2Panel3
             // 
-            label12.AutoSize = true;
-            label12.BackColor = Color.Transparent;
-            label12.Font = new Font("Arial Rounded MT Bold", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label12.ForeColor = Color.MidnightBlue;
-            label12.Location = new Point(325, 32);
-            label12.Name = "label12";
-            label12.Size = new Size(201, 23);
-            label12.TabIndex = 40;
-            label12.Text = "Teodorico Santiago";
+            guna2Panel3.BorderRadius = 10;
+            guna2Panel3.Controls.Add(pictureBox4);
+            guna2Panel3.Controls.Add(label8);
+            guna2Panel3.Controls.Add(label28);
+            guna2Panel3.CustomizableEdges = customizableEdges35;
+            guna2Panel3.FillColor = Color.AliceBlue;
+            guna2Panel3.Location = new Point(11, 27);
+            guna2Panel3.Name = "guna2Panel3";
+            guna2Panel3.ShadowDecoration.CustomizableEdges = customizableEdges36;
+            guna2Panel3.Size = new Size(278, 65);
+            guna2Panel3.TabIndex = 36;
             // 
-            // guna2Panel4
+            // pictureBox4
             // 
-            guna2Panel4.BorderRadius = 10;
-            guna2Panel4.Controls.Add(label15);
-            guna2Panel4.Controls.Add(label13);
-            guna2Panel4.CustomizableEdges = customizableEdges35;
-            guna2Panel4.FillColor = Color.AliceBlue;
-            guna2Panel4.Location = new Point(325, 78);
-            guna2Panel4.Name = "guna2Panel4";
-            guna2Panel4.ShadowDecoration.CustomizableEdges = customizableEdges36;
-            guna2Panel4.Size = new Size(768, 115);
-            guna2Panel4.TabIndex = 41;
+            pictureBox4.BackColor = Color.Transparent;
+            pictureBox4.Image = Properties.Resources._823b4c1d_4ab6_4c82_ae73_c27227f0ead3;
+            pictureBox4.Location = new Point(16, 12);
+            pictureBox4.Name = "pictureBox4";
+            pictureBox4.Size = new Size(45, 45);
+            pictureBox4.SizeMode = PictureBoxSizeMode.StretchImage;
+            pictureBox4.TabIndex = 31;
+            pictureBox4.TabStop = false;
             // 
-            // label13
+            // label8
             // 
-            label13.AutoSize = true;
-            label13.Font = new Font("Segoe UI", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label13.ForeColor = Color.Black;
-            label13.Location = new Point(19, 20);
-            label13.Name = "label13";
-            label13.Size = new Size(628, 23);
-            label13.TabIndex = 41;
-            label13.Text = "Ako nga pala teacher mo crush kita nak, crushback mo ko perfect kita sa exam ;>";
+            label8.AutoSize = true;
+            label8.BackColor = Color.Transparent;
+            label8.Font = new Font("Rockwell", 10.2F, FontStyle.Italic, GraphicsUnit.Point, 0);
+            label8.ForeColor = Color.SteelBlue;
+            label8.Location = new Point(67, 35);
+            label8.Name = "label8";
+            label8.Size = new Size(115, 20);
+            label8.TabIndex = 35;
+            label8.Text = "ABA Therapist";
             // 
-            // guna2Panel5
+            // label28
             // 
-            guna2Panel5.BorderRadius = 10;
-            guna2Panel5.Controls.Add(label16);
-            guna2Panel5.Controls.Add(label14);
-            guna2Panel5.CustomizableEdges = customizableEdges33;
-            guna2Panel5.FillColor = Color.DarkBlue;
-            guna2Panel5.Location = new Point(702, 314);
-            guna2Panel5.Name = "guna2Panel5";
-            guna2Panel5.ShadowDecoration.CustomizableEdges = customizableEdges34;
-            guna2Panel5.Size = new Size(768, 84);
-            guna2Panel5.TabIndex = 42;
+            label28.AutoSize = true;
+            label28.BackColor = Color.Transparent;
+            label28.Font = new Font("Arial Rounded MT Bold", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label28.ForeColor = Color.MidnightBlue;
+            label28.Location = new Point(67, 12);
+            label28.Name = "label28";
+            label28.Size = new Size(201, 23);
+            label28.TabIndex = 32;
+            label28.Text = "Teodorico Santiago";
             // 
-            // label14
+            // guna2vSeparator1
             // 
-            label14.AutoSize = true;
-            label14.Font = new Font("Segoe UI", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label14.ForeColor = Color.White;
-            label14.Location = new Point(19, 20);
-            label14.Name = "label14";
-            label14.Size = new Size(119, 23);
-            label14.TabIndex = 41;
-            label14.Text = "Tanginamo po";
-            // 
-            // label15
-            // 
-            label15.AutoSize = true;
-            label15.Font = new Font("Segoe UI", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label15.ForeColor = Color.Black;
-            label15.Location = new Point(19, 77);
-            label15.Name = "label15";
-            label15.Size = new Size(61, 20);
-            label15.TabIndex = 42;
-            label15.Text = "9:45 PM";
-            // 
-            // label16
-            // 
-            label16.AutoSize = true;
-            label16.Font = new Font("Segoe UI", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label16.ForeColor = Color.White;
-            label16.Location = new Point(21, 55);
-            label16.Name = "label16";
-            label16.Size = new Size(61, 20);
-            label16.TabIndex = 43;
-            label16.Text = "9:45 PM";
-            // 
-            // guna2TextBox1
-            // 
-            guna2TextBox1.BorderRadius = 10;
-            guna2TextBox1.CustomizableEdges = customizableEdges31;
-            guna2TextBox1.DefaultText = "Share a learning update...";
-            guna2TextBox1.DisabledState.BorderColor = Color.FromArgb(208, 208, 208);
-            guna2TextBox1.DisabledState.FillColor = Color.FromArgb(226, 226, 226);
-            guna2TextBox1.DisabledState.ForeColor = Color.FromArgb(138, 138, 138);
-            guna2TextBox1.DisabledState.PlaceholderForeColor = Color.FromArgb(138, 138, 138);
-            guna2TextBox1.FocusedState.BorderColor = Color.FromArgb(94, 148, 255);
-            guna2TextBox1.Font = new Font("Segoe UI", 9F);
-            guna2TextBox1.HoverState.BorderColor = Color.FromArgb(94, 148, 255);
-            guna2TextBox1.Location = new Point(325, 713);
-            guna2TextBox1.Margin = new Padding(3, 4, 3, 4);
-            guna2TextBox1.Name = "guna2TextBox1";
-            guna2TextBox1.PlaceholderText = "";
-            guna2TextBox1.SelectedText = "";
-            guna2TextBox1.ShadowDecoration.CustomizableEdges = customizableEdges32;
-            guna2TextBox1.Size = new Size(1002, 60);
-            guna2TextBox1.TabIndex = 43;
-            // 
-            // guna2Button2
-            // 
-            guna2Button2.CustomizableEdges = customizableEdges29;
-            guna2Button2.DisabledState.BorderColor = Color.DarkGray;
-            guna2Button2.DisabledState.CustomBorderColor = Color.DarkGray;
-            guna2Button2.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
-            guna2Button2.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
-            guna2Button2.Font = new Font("Segoe UI", 9F);
-            guna2Button2.ForeColor = Color.White;
-            guna2Button2.Location = new Point(0, 0);
-            guna2Button2.Name = "guna2Button2";
-            guna2Button2.ShadowDecoration.CustomizableEdges = customizableEdges30;
-            guna2Button2.Size = new Size(225, 56);
-            guna2Button2.TabIndex = 44;
-            guna2Button2.Text = "guna2Button2";
-            // 
-            // guna2Button5
-            // 
-            guna2Button5.BorderRadius = 10;
-            guna2Button5.CustomizableEdges = customizableEdges27;
-            guna2Button5.DisabledState.BorderColor = Color.DarkGray;
-            guna2Button5.DisabledState.CustomBorderColor = Color.DarkGray;
-            guna2Button5.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
-            guna2Button5.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
-            guna2Button5.FillColor = Color.Navy;
-            guna2Button5.Font = new Font("Bahnschrift", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            guna2Button5.ForeColor = Color.White;
-            guna2Button5.Location = new Point(1333, 713);
-            guna2Button5.Name = "guna2Button5";
-            guna2Button5.ShadowDecoration.CustomizableEdges = customizableEdges28;
-            guna2Button5.Size = new Size(160, 60);
-            guna2Button5.TabIndex = 45;
-            guna2Button5.Text = "Send";
+            guna2vSeparator1.FillColor = Color.Navy;
+            guna2vSeparator1.Location = new Point(292, 3);
+            guna2vSeparator1.Name = "guna2vSeparator1";
+            guna2vSeparator1.Size = new Size(12, 782);
+            guna2vSeparator1.TabIndex = 0;
             // 
             // ParentMessages
             // 
@@ -845,14 +825,14 @@
             ((System.ComponentModel.ISupportInitialize)pictureBox6).EndInit();
             guna2Panel2.ResumeLayout(false);
             guna2Panel2.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBox4).EndInit();
-            guna2Panel3.ResumeLayout(false);
-            guna2Panel3.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBox7).EndInit();
-            guna2Panel4.ResumeLayout(false);
-            guna2Panel4.PerformLayout();
             guna2Panel5.ResumeLayout(false);
             guna2Panel5.PerformLayout();
+            guna2Panel4.ResumeLayout(false);
+            guna2Panel4.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox7).EndInit();
+            guna2Panel3.ResumeLayout(false);
+            guna2Panel3.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox4).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -903,7 +883,6 @@
         private PictureBox pictureBox7;
         private Label label6;
         private Label label7;
-        private Guna.UI2.WinForms.Guna2Button guna2Button2;
         private Guna.UI2.WinForms.Guna2TextBox guna2TextBox1;
         private Label label16;
         private Label label15;

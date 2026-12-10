@@ -501,9 +501,9 @@
             label9.ForeColor = Color.RoyalBlue;
             label9.Location = new Point(366, 43);
             label9.Name = "label9";
-            label9.Size = new Size(438, 23);
+            label9.Size = new Size(464, 23);
             label9.TabIndex = 7;
-            label9.Text = "P A R E N T    P O R T A L   /   P R O G R A M S";
+            label9.Text = "P A R E N T ' S    P O R T A L   /   P R O G R A M S";
             // 
             // label10
             // 

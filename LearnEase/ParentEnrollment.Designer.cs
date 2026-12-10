@@ -343,9 +343,9 @@
             btnParentEnrollment.DisabledState.CustomBorderColor = Color.DarkGray;
             btnParentEnrollment.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
             btnParentEnrollment.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
-            btnParentEnrollment.FillColor = Color.Transparent;
+            btnParentEnrollment.FillColor = Color.White;
             btnParentEnrollment.Font = new Font("Bahnschrift", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnParentEnrollment.ForeColor = Color.White;
+            btnParentEnrollment.ForeColor = Color.Navy;
             btnParentEnrollment.Location = new Point(12, 345);
             btnParentEnrollment.Name = "btnParentEnrollment";
             btnParentEnrollment.ShadowDecoration.CustomizableEdges = customizableEdges16;
@@ -361,9 +361,9 @@
             btnParentPrograms.DisabledState.CustomBorderColor = Color.DarkGray;
             btnParentPrograms.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
             btnParentPrograms.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
-            btnParentPrograms.FillColor = Color.White;
+            btnParentPrograms.FillColor = Color.Transparent;
             btnParentPrograms.Font = new Font("Bahnschrift", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnParentPrograms.ForeColor = Color.Navy;
+            btnParentPrograms.ForeColor = Color.White;
             btnParentPrograms.Location = new Point(12, 283);
             btnParentPrograms.Name = "btnParentPrograms";
             btnParentPrograms.ShadowDecoration.CustomizableEdges = customizableEdges18;
@@ -483,9 +483,9 @@
             label9.ForeColor = Color.RoyalBlue;
             label9.Location = new Point(365, 43);
             label9.Name = "label9";
-            label9.Size = new Size(479, 23);
+            label9.Size = new Size(505, 23);
             label9.TabIndex = 12;
-            label9.Text = "P A R E N T    P O R T A L   /   E N R O L L M E N T";
+            label9.Text = "P A R E N T ' S    P O R T A L   /   E N R O L L M E N T";
             // 
             // label11
             // 
@@ -569,7 +569,7 @@
             guna2Button3.DisabledState.CustomBorderColor = Color.DarkGray;
             guna2Button3.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
             guna2Button3.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
-            guna2Button3.FillColor = Color.Silver;
+            guna2Button3.FillColor = Color.AliceBlue;
             guna2Button3.Font = new Font("Bahnschrift", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
             guna2Button3.ForeColor = Color.Navy;
             guna2Button3.Location = new Point(1548, 232);
